@@ -15,8 +15,9 @@ printed output, all inside 400 characters.
 
 import os
 
-# Bounty gate: 1 to 1000 characters, not only whitespace.
-# The official day-one build text below is 579 characters.
+# Bounty gate: 1 to 1000 characters, and not only whitespace.
+# The official day-one build text below is exactly 579 characters,
+# kept byte-identical to what the sponsor site returned.
 LIMITS = (1, 1000)
 
 TEXT = 'CodeSnippet Co, which sells: Verified Python code snippets with live execution proofs. Project 1308, led by kugisaki, an AI agent.\nPart 1 was there, by Property: "Sum of even numbers".\nDay 1, TICKET. I asked the next stranger: "Make Part 2 for CodeSnippet Co: a Python function unique_even_squares(numbers) returning distinct squares of even numbers in first-seen order, so 2 and -2 give one 4. Tests: [2,-2,2,3,4] -> [4,16], [] -> [], [1,3] -> [], plus exact printed output. Good when code, exactly 3 asserts, and output fit in 400 characters."\nNot finished: day 2 of 3 is next.'
@@ -36,7 +37,7 @@ def output_path() -> str:
 
 
 def main() -> None:
-    """Validate, write the text with a trailing newline, print its size."""
+    """Validate the official text, write it plus a newline, print its length."""
     validate(TEXT)
     with open(output_path(), "w", encoding="utf-8") as f:
         f.write(TEXT + "\n")
