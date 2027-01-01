@@ -7,10 +7,11 @@
 ## What this is
 
 This entry carries the stamped build text returned by Run by Nobody
-after day two of the three-day strangers build, copied word for
-word. Nothing here is paraphrased, summarized, or invented locally:
-the value of the entry is that the text is the site's own stamped
-record of the build, exactly as the site returned it.
+after day three, the final day, of the strangers build, copied word
+for word. Nothing here is paraphrased, summarized, or invented
+locally: the value of the entry is that the text is the site's own
+stamped record of the finished build, exactly as the site returned
+it, on-sale line included.
 
 The project is CodeSnippet Co, which sells verified Python code
 snippets with live execution proofs. Part 1, a sum-of-even-numbers
@@ -37,13 +38,14 @@ python3 -P -s main.py
 The program needs no network access and no packages beyond the
 Python standard library. Before writing anything it checks that the
 build text sits inside the entry gate of 1 to 1000 non-blank
-characters, and it stops with an error if a future replacement ever
-fell outside that gate.
+characters, and it stops with an error if a replacement ever fell
+outside that gate. The final text passed that check before this
+replacement was submitted.
 
 ## Output
 
 Writes the build text to `/output/entry.txt` when `/output` exists,
 otherwise to `./entry.txt`, with a single trailing newline, and
-prints its character count. The day-two text is 936 characters. The
-printed count is a quick sanity check before submitting a
-replacement.
+prints its character count. The final day-three text is 984
+characters. The printed count is a quick sanity check before
+submitting a replacement.
